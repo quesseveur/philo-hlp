@@ -5849,5 +5849,60 @@
       "victoire",
       "printemps"
     ]
-  }
+  },
+  {
+    "id": "nca_2026_1",
+    "auteur": {
+      "nom": "Durkheim",
+      "prenom": "Émile",
+      "initiale": "É",
+      "particule": ""
+    },
+    "titre": "L'Éducation morale",
+    "genre": "essaip",
+    "datepub": "1902-1903",
+    "reference_complementaire": "",
+    "lieu": "Nouvelle-Calédonie",
+    "annee": "2026",
+    "jour": 1,
+    "type_session": "",
+    "semestre": "RS",
+    "a_un_corrige": false,
+    "chapeau": "",
+    "questions": [
+      {
+        "discipline": "phil",
+        "intitule": "D’après ce texte, en quoi la règle peut-elle être « un instrument d’affranchissement et de liberté » ?",
+        "theme_programme": "ETA"
+      },
+      {
+        "discipline": "litt",
+        "intitule": "La littérature et les arts nous enseignent-ils que le bonheur réside dans la « modération du désir » ?",
+        "theme_programme": "OdS"
+      }
+    ],
+    "texte": "La discipline est donc utile, non pas seulement dans l’intérêt de la société, et comme le moyen indispensable sans lequel il ne saurait y avoir de coopération régulière, mais dans l’intérêt même de l’individu. C’est par elle que nous apprenons cette modération du désir sans laquelle l’homme ne saurait être heureux. Et, par là, elle contribue même, pour une large part, à former ce qu’il y a de plus essentiel en chacun de nous, je veux dire notre personnalité. Car cette faculté de contenir nos tendances, de résister à nous-mêmes, que nous acquérons à l’école de la discipline morale, est la condition indispensable à l’apparition de la volonté réfléchie et personnelle. La règle, parce qu’elle nous apprend à nous modérer, à nous maîtriser, est un instrument d’affranchissement et de liberté. J’ajoute que c’est surtout dans des sociétés démocratiques comme la nôtre qu’il est indispensable d’apprendre à l’enfant cette modération salutaire. Car, parce que les barrières conventionnelles, qui, dans les sociétés organisées sur d’autres bases, contenaient violemment les désirs et les ambitions, sont en partie tombées, il n’y a plus que la discipline morale qui puisse exercer cette action régulatrice dont l’homme ne peut se passer. Parce qu’en principe toutes les carrières sont ouvertes à tous, le désir de s’élever est plus facilement exposé à se surexciter et à s’enfiévrer au-delà de toute mesure, jusqu’à ne plus connaître pratiquement de limites. Il faut donc que l’éducation fasse sentir de bonne heure à l’enfant qu’en dehors de ces bornes artificielles, dont l’histoire a fait et continue à faire justice, il en est d’autres qui sont fondées dans la nature des choses, c’est-à-dire dans la nature de chacun de nous. Il ne s’agit nullement de le dresser insidieusement[^1] à une résignation quand même, d’endormir en lui les ambitions légitimes, de l’empêcher de regarder au-delà de sa condition présente ; tentatives qui seraient en contradiction avec les principes mêmes de notre organisation sociale. Mais il faut lui faire comprendre que le moyen d’être heureux est de se proposer des objectifs prochains, réalisables, en rapport avec la nature de chacun, et de les atteindre, non de tendre nerveusement et douloureusement sa volonté vers des fins infiniment éloignées et par conséquent inaccessibles.\n\n\n[^1]: insidieusement : d’une manière dissimulée et trompeuse.",
+    "themes_index": [
+      "discipline",
+      "règle",
+      "convention",
+      "enfance",
+      "éducation",
+      "éducation morale",
+      "liberté",
+      "émancipation",
+      "soi",
+      "maîtrise de soi",
+      "volonté",
+      "désir",
+      "modération du désir",
+      "bonheur",
+      "personnalité",
+      "démocratie",
+      "ambition",
+      "volonté",
+      "limite",
+      "socialisation"
+    ]
+  },
 ]

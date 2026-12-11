@@ -1,0 +1,223 @@
+---
+layout: default
+title: Carte thématique
+permalink: /index-sujets-hlp/carte-thematique/
+---
+
+<h1>Carte thématique et index thématique détaillé</h1>
+<p class="carte-mentale-intro">La carte ci-dessous permet d’explorer les mots-clés réellement indexés dans les sujets. Déployez un chapitre pour afficher ses termes récurrents, puis cliquez sur un mot-clé pour retrouver les sujets correspondants directement sur la page de recherche.<br/>
+En-dessous de cette carte, vous trouverez les principaux thèmes indexés, de manière plus linéaire. Il est possible de déployer deux chapitres à chaque fois au plus, pour des questions de lisibilité. Les mots-clés qui appartiennent à plusieurs chapitres sont indiqués tant dans la carte thématique que dans l'index thématique détaillé en bas de page.<br/>
+Vous pouvez ainsi vous faire une bonne idée des principaux thèmes liés à chaque sujets.</p>
+
+<h2 id="titre-index-thematique">Carte thématique des termes indexés</h2>
+<div class="carte-mentale-outils">
+  <label for="seuil-carte-mentale">Afficher les mots indexés au moins</label>
+  <select id="seuil-carte-mentale">
+    <option value="2">2 fois — exploration large</option>
+    <option value="3" selected>3 fois ou plus (recommandé)</option>
+  </select>
+</div>
+
+<p id="etat-carte-mentale" class="carte-mentale-etat" aria-live="polite">Chargement de la carte thématique…</p>
+
+<!--<div class="carte-mentale-legende" aria-label="Légende de la carte">
+  <span><i class="trait-plein" aria-hidden="true"></i> déploiement d’un chapitre</span>
+  <span><i class="trait-pointille" aria-hidden="true"></i> rattachement à un autre chapitre, visible au survol ou au focus</span>
+</div>-->
+
+<div id="carte-mentale" class="carte-mentale">
+  <svg id="liaisons-carte-mentale" aria-hidden="true"></svg>
+  <section id="carte-semestre-1" class="carte-mentale__semestre carte-mentale__semestre--haut" aria-label="Semestre 1 : La Recherche de soi"></section>
+  <section id="carte-semestre-2" class="carte-mentale__semestre carte-mentale__semestre--bas" aria-label="Semestre 2 : L’humanité en question"></section>
+</div>
+
+<p id="explication-liens-croises" class="carte-mentale-explication">Un mot au contour pointillé est présent dans au moins deux chapitres au seuil choisi. Son survol ou son focus fait apparaître ses autres rattachements.</p>
+
+<!-- INDEX-THEMATIQUE-DEBUT -->
+{% assign recherche_url = '/index-sujets-hlp/sujets/' | relative_url %}
+<section id="index-thematique-detaille" class="index-thematique" aria-labelledby="titre-index-thematique">
+  <h2 id="titre-index-thematique">Consulter l’index thématique détaillé</h2>
+  <p class="note">Cette liste complète la carte mentale. Ouvrez les chapitres qui vous intéressent, puis cliquez sur un mot-clé pour lancer une recherche directe dans les sujets. Les mots-clés qui sont <span class="index-tag-partage">mis en valeur</span> (entourés et rouge orangé) sont présents dans les deux chapitres sélectionnés.</p>
+
+  <details class="index-semestre">
+    <summary>Semestre 1 — La Recherche de soi</summary>
+    <div class="index-grille">
+      <details class="index-chapitre" data-index-chapitre>
+        <summary><span>ETA</span> Éducation, transmission et émancipation</summary>
+        <div class="index-contenu">
+          <section>
+            <h3>Sur la difficulté à transmettre</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=apprentissage">apprentissage</a><a href="{{ recherche_url }}?q=connaissances">connaissances</a><a href="{{ recherche_url }}?q=%C3%A9ducation">éducation</a><a href="{{ recherche_url }}?q=ennui">ennui</a><a href="{{ recherche_url }}?q=innocence">innocence</a><a href="{{ recherche_url }}?q=parole">parole</a></p>
+          </section>
+          <section>
+            <h3>Sur la transmission familiale</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=ambition">ambition</a><a href="{{ recherche_url }}?q=autorit%C3%A9">autorité</a><a href="{{ recherche_url }}?q=culture">culture</a><a href="{{ recherche_url }}?q=enfant">enfant</a><a href="{{ recherche_url }}?q=famille">famille</a><a href="{{ recherche_url }}?q=%C3%A9ducation">éducation</a><a href="{{ recherche_url }}?q=identification">identification</a><a href="{{ recherche_url }}?q=transmission">transmission</a></p>
+          </section>
+          <section>
+            <h3>Sur l&#x27;apprentissage de la liberté</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=citoyen">citoyen</a><a href="{{ recherche_url }}?q=%C3%A9ducation">éducation</a><a href="{{ recherche_url }}?q=ennui">ennui</a><a href="{{ recherche_url }}?q=facult%C3%A9s">facultés</a><a href="{{ recherche_url }}?q=formation">formation</a><a href="{{ recherche_url }}?q=innocence">innocence</a><a href="{{ recherche_url }}?q=libert%C3%A9">liberté</a></p>
+          </section>
+          <section>
+            <h3>Sur le rapport à la culture</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=ambition">ambition</a><a href="{{ recherche_url }}?q=culture">culture</a><a href="{{ recherche_url }}?q=lecture">lecture</a><a href="{{ recherche_url }}?q=loisirs">loisirs</a><a href="{{ recherche_url }}?q=socialisation">socialisation</a></p>
+          </section>
+          <section>
+            <h3>Sur la question des apprentissages</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=apprentissage">apprentissage</a><a href="{{ recherche_url }}?q=ch%C3%A2timents">châtiments</a><a href="{{ recherche_url }}?q=curiosit%C3%A9">curiosité</a><a href="{{ recherche_url }}?q=%C3%A9ducation">éducation</a><a href="{{ recherche_url }}?q=enfant">enfant</a><a href="{{ recherche_url }}?q=explications">explications</a><a href="{{ recherche_url }}?q=ignorance">ignorance</a><a href="{{ recherche_url }}?q=instruction">instruction</a><a href="{{ recherche_url }}?q=le%C3%A7on">leçon</a><a href="{{ recherche_url }}?q=parole">parole</a><a href="{{ recherche_url }}?q=pr%C3%A9jug%C3%A9s">préjugés</a><a href="{{ recherche_url }}?q=savoir">savoir</a><a href="{{ recherche_url }}?q=soci%C3%A9t%C3%A9">société</a></p>
+          </section>
+        </div>
+      </details>
+      <details class="index-chapitre" data-index-chapitre>
+        <summary><span>EXS</span> Les expressions de la sensibilité</summary>
+        <div class="index-contenu">
+          <section>
+            <h3>Autour des émotions</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=amour">amour</a><a href="{{ recherche_url }}?q=deuil">deuil</a><a href="{{ recherche_url }}?q=%C3%A9motions">émotions</a><a href="{{ recherche_url }}?q=larmes">larmes</a><a href="{{ recherche_url }}?q=passion">passion</a><a href="{{ recherche_url }}?q=piti%C3%A9">pitié</a><a href="{{ recherche_url }}?q=sensibilit%C3%A9">sensibilité</a><a href="{{ recherche_url }}?q=sentiments">sentiments</a><a href="{{ recherche_url }}?q=souffrance">souffrance</a><a href="{{ recherche_url }}?q=solitude">solitude</a><a href="{{ recherche_url }}?q=tristesse">tristesse</a></p>
+          </section>
+          <section>
+            <h3>Sur l&#x27;art (et la création artistique)</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=art">art</a><a href="{{ recherche_url }}?q=beaut%C3%A9">beauté</a><a href="{{ recherche_url }}?q=contemplation">contemplation</a><a href="{{ recherche_url }}?q=cr%C3%A9ation">création</a><a href="{{ recherche_url }}?q=d%C3%A9sir">désir</a><a href="{{ recherche_url }}?q=divertissement">divertissement</a><a href="{{ recherche_url }}?q=exp%C3%A9rience%20esth%C3%A9tique">expérience esthétique</a><a href="{{ recherche_url }}?q=inspiration">inspiration</a><a href="{{ recherche_url }}?q=intellection">intellection</a><a href="{{ recherche_url }}?q=passion">passion</a><a href="{{ recherche_url }}?q=sensation">sensation</a><a href="{{ recherche_url }}?q=sensibilit%C3%A9">sensibilité</a><a href="{{ recherche_url }}?q=solitude">solitude</a><a href="{{ recherche_url }}?q=sublime">sublime</a></p>
+          </section>
+          <section>
+            <h3>Au sujet du rapport de l&#x27;humain à la nature dans le romantisme</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=nature%20%28environnement%29">nature (environnement)</a><a href="{{ recherche_url }}?q=nuit">nuit</a><a href="{{ recherche_url }}?q=paysage">paysage</a><a href="{{ recherche_url }}?q=sensibilit%C3%A9">sensibilité</a></p>
+          </section>
+          <section>
+            <h3>Autour du son</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=bruit">bruit</a><a href="{{ recherche_url }}?q=musique">musique</a><a href="{{ recherche_url }}?q=silence">silence</a><a href="{{ recherche_url }}?q=solitude">solitude</a><a href="{{ recherche_url }}?q=son">son</a></p>
+          </section>
+          <section>
+            <h3>Sur la sensibilité aux autres ou aux animaux</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=amiti%C3%A9">amitié</a><a href="{{ recherche_url }}?q=conscience">conscience</a><a href="{{ recherche_url }}?q=morale">morale</a><a href="{{ recherche_url }}?q=piti%C3%A9">pitié</a><a href="{{ recherche_url }}?q=sensibilit%C3%A9">sensibilité</a><a href="{{ recherche_url }}?q=sentiments">sentiments</a><a href="{{ recherche_url }}?q=vertu">vertu</a></p>
+          </section>
+        </div>
+      </details>
+      <details class="index-chapitre" data-index-chapitre>
+        <summary><span>MM</span> Les métamorphoses du moi</summary>
+        <div class="index-contenu">
+          <section>
+            <h3>Sur le rapport à soi</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=biographie">biographie</a><a href="{{ recherche_url }}?q=changement">changement</a><a href="{{ recherche_url }}?q=conscience">conscience</a><a href="{{ recherche_url }}?q=corps">corps</a><a href="{{ recherche_url }}?q=intime">intime</a><a href="{{ recherche_url }}?q=introspection">introspection</a><a href="{{ recherche_url }}?q=se%20trouver">se trouver</a><a href="{{ recherche_url }}?q=langage">langage</a><a href="{{ recherche_url }}?q=mensonge">mensonge</a><a href="{{ recherche_url }}?q=m%C3%A9moire">mémoire</a><a href="{{ recherche_url }}?q=moi">moi</a><a href="{{ recherche_url }}?q=narcissisme">narcissisme</a><a href="{{ recherche_url }}?q=nostalgie">nostalgie</a><a href="{{ recherche_url }}?q=personnage">personnage</a><a href="{{ recherche_url }}?q=personnalit%C3%A9">personnalité</a><a href="{{ recherche_url }}?q=sinc%C3%A9rit%C3%A9">sincérité</a><a href="{{ recherche_url }}?q=soi">soi</a><a href="{{ recherche_url }}?q=solitude">solitude</a><a href="{{ recherche_url }}?q=sujet">sujet</a><a href="{{ recherche_url }}?q=tristesse">tristesse</a></p>
+          </section>
+          <section>
+            <h3>Sur l&#x27;identité</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=apparences">apparences</a><a href="{{ recherche_url }}?q=caract%C3%A8re">caractère</a><a href="{{ recherche_url }}?q=changement">changement</a><a href="{{ recherche_url }}?q=corps">corps</a><a href="{{ recherche_url }}?q=identit%C3%A9">identité</a><a href="{{ recherche_url }}?q=int%C3%A9riorit%C3%A9">intériorité</a><a href="{{ recherche_url }}?q=masque">masque</a><a href="{{ recherche_url }}?q=m%C3%A9moire">mémoire</a><a href="{{ recherche_url }}?q=pass%C3%A9">passé</a><a href="{{ recherche_url }}?q=personnage">personnage</a><a href="{{ recherche_url }}?q=personnalit%C3%A9">personnalité</a><a href="{{ recherche_url }}?q=r%C3%AAve">rêve</a><a href="{{ recherche_url }}?q=singularit%C3%A9">singularité</a><a href="{{ recherche_url }}?q=substance">substance</a><a href="{{ recherche_url }}?q=sujet">sujet</a><a href="{{ recherche_url }}?q=vie">vie</a><a href="{{ recherche_url }}?q=%C3%A2ge%20de%20la%20vie">âge de la vie</a></p>
+          </section>
+          <section>
+            <h3>Sur le rapport à l&#x27;autre</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=autrui">autrui</a><a href="{{ recherche_url }}?q=famille">famille</a><a href="{{ recherche_url }}?q=personnage">personnage</a><a href="{{ recherche_url }}?q=reconnaissance">reconnaissance</a><a href="{{ recherche_url }}?q=r%C3%B4le">rôle</a><a href="{{ recherche_url }}?q=soci%C3%A9t%C3%A9">société</a><a href="{{ recherche_url }}?q=th%C3%A9%C3%A2tre">théâtre</a></p>
+          </section>
+          <section>
+            <h3>Sur les âges ou étapes de la vie</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=adulte">adulte</a><a href="{{ recherche_url }}?q=adolescence">adolescence</a><a href="{{ recherche_url }}?q=enfant">enfant</a><a href="{{ recherche_url }}?q=enfance">enfance</a><a href="{{ recherche_url }}?q=existence">existence</a><a href="{{ recherche_url }}?q=famille">famille</a><a href="{{ recherche_url }}?q=maladie">maladie</a><a href="{{ recherche_url }}?q=naissance">naissance</a><a href="{{ recherche_url }}?q=parent">parent</a><a href="{{ recherche_url }}?q=regrets">regrets</a><a href="{{ recherche_url }}?q=souvenir">souvenir</a><a href="{{ recherche_url }}?q=temps">temps</a><a href="{{ recherche_url }}?q=passage%20du%20temps">passage du temps</a><a href="{{ recherche_url }}?q=vie">vie</a><a href="{{ recherche_url }}?q=%C3%A2ge%20de%20la%20vie">âge de la vie</a><a href="{{ recherche_url }}?q=vieillesse">vieillesse</a></p>
+          </section>
+          <section>
+            <h3>Sur la morale</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=bonheur">bonheur</a><a href="{{ recherche_url }}?q=d%C3%A9sir">désir</a><a href="{{ recherche_url }}?q=divertissement">divertissement</a><a href="{{ recherche_url }}?q=imagination">imagination</a><a href="{{ recherche_url }}?q=morale">morale</a><a href="{{ recherche_url }}?q=conscience%20morale">conscience morale</a><a href="{{ recherche_url }}?q=passion">passion</a></p>
+          </section>
+          <section>
+            <h3>Sur la conscience et l&#x27;inconscient</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=conscience">conscience</a><a href="{{ recherche_url }}?q=inconscient">inconscient</a><a href="{{ recherche_url }}?q=pulsions">pulsions</a><a href="{{ recherche_url }}?q=psychanalyse">psychanalyse</a><a href="{{ recherche_url }}?q=r%C3%AAve">rêve</a></p>
+          </section>
+          <section>
+            <h3>Sur le récit de soi</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=communication">communication</a><a href="{{ recherche_url }}?q=%C3%A9criture">écriture</a><a href="{{ recherche_url }}?q=enfance">enfance</a><a href="{{ recherche_url }}?q=post%C3%A9rit%C3%A9">postérité</a><a href="{{ recherche_url }}?q=relation">relation</a></p>
+          </section>
+        </div>
+      </details>
+    </div>
+  </details>
+
+  <details class="index-semestre">
+    <summary>Semestre 2 — L’Humanité en question</summary>
+    <div class="index-grille">
+      <details class="index-chapitre" data-index-chapitre>
+        <summary><span>CC</span> Création, continuités et ruptures</summary>
+        <div class="index-contenu">
+          <section>
+            <h3>Sur le progrès scientifique, et les éventuelles discontinuités</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=%C3%A9lectricit%C3%A9">électricité</a><a href="{{ recherche_url }}?q=lois%20de%20la%20nature">lois de la nature</a><a href="{{ recherche_url }}?q=sciences">sciences</a><a href="{{ recherche_url }}?q=scientifique">scientifique</a><a href="{{ recherche_url }}?q=soci%C3%A9t%C3%A9">société</a><a href="{{ recherche_url }}?q=technique%20et%20sciences">technique et sciences</a><a href="{{ recherche_url }}?q=technologie">technologie</a></p>
+          </section>
+          <section>
+            <h3>Sur les ruptures artistiques, la nouveauté et les avant-gardes</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=ancien">ancien</a><a href="{{ recherche_url }}?q=architecture">architecture</a><a href="{{ recherche_url }}?q=art">art</a><a href="{{ recherche_url }}?q=style%20artistique">style artistique</a><a href="{{ recherche_url }}?q=avant-garde">avant-garde</a><a href="{{ recherche_url }}?q=cubisme">cubisme</a><a href="{{ recherche_url }}?q=culture">culture</a><a href="{{ recherche_url }}?q=id%C3%A9al">idéal</a><a href="{{ recherche_url }}?q=morale">morale</a><a href="{{ recherche_url }}?q=nouveaut%C3%A9">nouveauté</a><a href="{{ recherche_url }}?q=passion">passion</a><a href="{{ recherche_url }}?q=progr%C3%A8s">progrès</a><a href="{{ recherche_url }}?q=religion">religion</a></p>
+          </section>
+          <section>
+            <h3>Sur la création littéraire</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=cr%C3%A9ation">création</a><a href="{{ recherche_url }}?q=critique%20%28litt%C3%A9raire%29">critique (littéraire)</a><a href="{{ recherche_url }}?q=%C3%A9crivain">écrivain</a><a href="{{ recherche_url }}?q=g%C3%A9n%C3%A9ration">génération</a><a href="{{ recherche_url }}?q=g%C3%A9nie">génie</a><a href="{{ recherche_url }}?q=influence">influence</a><a href="{{ recherche_url }}?q=lecture">lecture</a><a href="{{ recherche_url }}?q=nouveaut%C3%A9">nouveauté</a><a href="{{ recherche_url }}?q=penseur">penseur</a><a href="{{ recherche_url }}?q=tradition">tradition</a></p>
+          </section>
+        </div>
+      </details>
+      <details class="index-chapitre" data-index-chapitre>
+        <summary><span>HV</span> Histoire et violence</summary>
+        <div class="index-contenu">
+          <section>
+            <h3>Sur la Shoah</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=camp%20de%20concentration">camp de concentration</a><a href="{{ recherche_url }}?q=centre%20de%20mise%20%C3%A0%20mort">centre de mise à mort</a><a href="{{ recherche_url }}?q=d%C3%A9portation">déportation</a><a href="{{ recherche_url }}?q=ex%C3%A9cution">exécution</a><a href="{{ recherche_url }}?q=guerre%20%28Seconde%20Guerre%20mondiale%29">guerre (Seconde Guerre mondiale)</a><a href="{{ recherche_url }}?q=R%C3%A9sistants">Résistants</a><a href="{{ recherche_url }}?q=Shoah">Shoah</a><a href="{{ recherche_url }}?q=SS">SS</a><a href="{{ recherche_url }}?q=t%C3%A9moignage">témoignage</a><a href="{{ recherche_url }}?q=traumatisme">traumatisme</a><a href="{{ recherche_url }}?q=violence">violence</a></p>
+          </section>
+          <section>
+            <h3>Sur la guerre en général</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=arm%C3%A9e">armée</a><a href="{{ recherche_url }}?q=armes">armes</a><a href="{{ recherche_url }}?q=bataille">bataille</a><a href="{{ recherche_url }}?q=blessure">blessure</a><a href="{{ recherche_url }}?q=brutalisation">brutalisation</a><a href="{{ recherche_url }}?q=classes%20sociales">classes sociales</a><a href="{{ recherche_url }}?q=combat">combat</a><a href="{{ recherche_url }}?q=esth%C3%A9tique%20de%20la%20violence">esthétique de la violence</a><a href="{{ recherche_url }}?q=ex%C3%A9cution">exécution</a><a href="{{ recherche_url }}?q=folie">folie</a><a href="{{ recherche_url }}?q=guerre">guerre</a><a href="{{ recherche_url }}?q=marche%20%28militaire%29">marche (militaire)</a><a href="{{ recherche_url }}?q=mort">mort</a><a href="{{ recherche_url }}?q=paix">paix</a><a href="{{ recherche_url }}?q=patriotisme">patriotisme</a><a href="{{ recherche_url }}?q=poilus">poilus</a><a href="{{ recherche_url }}?q=religion">religion</a><a href="{{ recherche_url }}?q=strat%C3%A9gie">stratégie</a><a href="{{ recherche_url }}?q=torture">torture</a><a href="{{ recherche_url }}?q=traumatisme">traumatisme</a><a href="{{ recherche_url }}?q=valeurs">valeurs</a><a href="{{ recherche_url }}?q=victime">victime</a><a href="{{ recherche_url }}?q=vie%20%28et%20mort%29">vie (et mort)</a><a href="{{ recherche_url }}?q=violence">violence</a></p>
+          </section>
+          <section>
+            <h3>Au sujet de la capacité à témoigner du passé</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=absurde">absurde</a><a href="{{ recherche_url }}?q=enfant">enfant</a><a href="{{ recherche_url }}?q=incompr%C3%A9hension">incompréhension</a><a href="{{ recherche_url }}?q=m%C3%A9moire">mémoire</a><a href="{{ recherche_url }}?q=oubli">oubli</a><a href="{{ recherche_url }}?q=souvenir">souvenir</a><a href="{{ recherche_url }}?q=t%C3%A9moignage">témoignage</a><a href="{{ recherche_url }}?q=traumatisme">traumatisme</a><a href="{{ recherche_url }}?q=violence">violence</a></p>
+          </section>
+          <section>
+            <h3>Sur le rapport entre État et violence</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=d%C3%A9mocratie">démocratie</a><a href="{{ recherche_url }}?q=d%C3%A9sob%C3%A9issance">désobéissance</a><a href="{{ recherche_url }}?q=%C3%89tat">État</a><a href="{{ recherche_url }}?q=id%C3%A9ologie">idéologie</a><a href="{{ recherche_url }}?q=individu">individu</a><a href="{{ recherche_url }}?q=injustice">injustice</a><a href="{{ recherche_url }}?q=justice">justice</a><a href="{{ recherche_url }}?q=patriotisme">patriotisme</a><a href="{{ recherche_url }}?q=pens%C3%A9e">pensée</a><a href="{{ recherche_url }}?q=politique">politique</a><a href="{{ recherche_url }}?q=pouvoir">pouvoir</a><a href="{{ recherche_url }}?q=religion">religion</a><a href="{{ recherche_url }}?q=sacrifice">sacrifice</a><a href="{{ recherche_url }}?q=violence">violence</a></p>
+          </section>
+          <section>
+            <h3>Sur l&#x27;industrialisation et la vie ouvrière</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=ali%C3%A9nation">aliénation</a><a href="{{ recherche_url }}?q=artificiel">artificiel</a><a href="{{ recherche_url }}?q=condition%20ouvri%C3%A8re">condition ouvrière</a><a href="{{ recherche_url }}?q=corps">corps</a><a href="{{ recherche_url }}?q=dialectique">dialectique</a><a href="{{ recherche_url }}?q=dignit%C3%A9%20humaine">dignité humaine</a><a href="{{ recherche_url }}?q=d%C3%A9shumanisation">déshumanisation</a><a href="{{ recherche_url }}?q=machines">machines</a><a href="{{ recherche_url }}?q=usine">usine</a><a href="{{ recherche_url }}?q=violence">violence</a></p>
+          </section>
+          <section>
+            <h3>Sur l&#x27;histoire</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=histoire">histoire</a><a href="{{ recherche_url }}?q=sacrifice">sacrifice</a><a href="{{ recherche_url }}?q=temps">temps</a><a href="{{ recherche_url }}?q=tradition">tradition</a><a href="{{ recherche_url }}?q=transmission">transmission</a></p>
+          </section>
+          <section>
+            <h3>Sur la (dé)colonisation</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=anthropocentrisme">anthropocentrisme</a><a href="{{ recherche_url }}?q=civilisation">civilisation</a><a href="{{ recherche_url }}?q=colonisation">colonisation</a><a href="{{ recherche_url }}?q=commerce">commerce</a><a href="{{ recherche_url }}?q=culture">culture</a><a href="{{ recherche_url }}?q=voyage">voyage</a></p>
+          </section>
+          <section>
+            <h3>Sur la paix</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=confiance">confiance</a><a href="{{ recherche_url }}?q=d%C3%A9sarmement">désarmement</a><a href="{{ recherche_url }}?q=droit%20international">droit international</a><a href="{{ recherche_url }}?q=relations%20inter-%C3%A9tatiques%2C%20%C3%89tat">relations inter-étatiques, État</a><a href="{{ recherche_url }}?q=paix">paix</a><a href="{{ recherche_url }}?q=pacifisme">pacifisme</a></p>
+          </section>
+        </div>
+      </details>
+      <details class="index-chapitre" data-index-chapitre>
+        <summary><span>HL</span> L’humain et ses limites</summary>
+        <div class="index-contenu">
+          <section>
+            <h3>Sur la transformation technique de l&#x27;humain (transhumanisme)</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=anomalie">anomalie</a><a href="{{ recherche_url }}?q=artificiel">artificiel</a><a href="{{ recherche_url }}?q=biologie">biologie</a><a href="{{ recherche_url }}?q=biog%C3%A9n%C3%A9tique">biogénétique</a><a href="{{ recherche_url }}?q=d%C3%A9shumanisation">déshumanisation</a><a href="{{ recherche_url }}?q=eug%C3%A9nisme">eugénisme</a><a href="{{ recherche_url }}?q=monstre">monstre</a><a href="{{ recherche_url }}?q=nature%20%28nature%20humaine%29">nature (nature humaine)</a><a href="{{ recherche_url }}?q=technique">technique</a><a href="{{ recherche_url }}?q=transhumanisme">transhumanisme</a></p>
+          </section>
+          <section>
+            <h3>Sur la finitude humaine</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=finitude">finitude</a><a href="{{ recherche_url }}?q=vie">vie</a><a href="{{ recherche_url }}?q=vieillissement">vieillissement</a></p>
+          </section>
+          <section>
+            <h3>Sur l&#x27;écologie</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=autolimitation">autolimitation</a><a href="{{ recherche_url }}?q=destruction">destruction</a><a href="{{ recherche_url }}?q=%C3%A9cologie">écologie</a><a href="{{ recherche_url }}?q=nature%20%28environnement%29">nature (environnement)</a><a href="{{ recherche_url }}?q=principe%20de%20pr%C3%A9caution">principe de précaution</a><a href="{{ recherche_url }}?q=technique%20%28ma%C3%AEtrise%20technique%20de%20la%20nature%29">technique (maîtrise technique de la nature)</a></p>
+          </section>
+          <section>
+            <h3>Sur la déshumanisation ou le posthumanisme (foucaldien)</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=d%C3%A9shumanisation">déshumanisation</a><a href="{{ recherche_url }}?q=eug%C3%A9nisme">eugénisme</a><a href="{{ recherche_url }}?q=individu">individu</a><a href="{{ recherche_url }}?q=monstre">monstre</a><a href="{{ recherche_url }}?q=nature%20%28nature%20humaine%29">nature (nature humaine)</a><a href="{{ recherche_url }}?q=soci%C3%A9t%C3%A9">société</a><a href="{{ recherche_url }}?q=valeurs">valeurs</a><a href="{{ recherche_url }}?q=violence">violence</a></p>
+          </section>
+          <section>
+            <h3>Sur l&#x27;influence de la société sur l&#x27;humanité</h3>
+            <p class="index-tags"><a href="{{ recherche_url }}?q=d%C3%A9personnalisation">dépersonnalisation</a><a href="{{ recherche_url }}?q=famille">famille</a><a href="{{ recherche_url }}?q=individu">individu</a><a href="{{ recherche_url }}?q=individualisme">individualisme</a><a href="{{ recherche_url }}?q=soci%C3%A9t%C3%A9">société</a><a href="{{ recherche_url }}?q=technique">technique</a></p>
+          </section>
+        </div>
+      </details>
+    </div>
+  </details>
+</section>
+<!-- INDEX-THEMATIQUE-FIN -->
+
+<script>
+  const urlDonneesCarte = "{{ '/index-sujets-hlp/donnees-recherche.json' | relative_url }}";
+  const urlRechercheCarte = "{{ '/index-sujets-hlp/sujets/' | relative_url }}";
+</script>
+<script src="{{ '/assets/carte-mentale.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/index-thematique.js' | relative_url }}" defer></script>

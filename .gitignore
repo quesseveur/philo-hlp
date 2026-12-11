@@ -1,0 +1,15 @@
+# Fichiers générés par Jekyll
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Dépendances locales Ruby et Bundler
+vendor/
+.bundle/
+
+# Fichiers temporaires Linux / éditeurs de code
+*~
+*.swp
+.vscode/
+.idea/
